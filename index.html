@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sirocco Surf Lodge — Surf, sleep & feast above Taghazout Bay, Morocco</title>
+<meta name="description" content="A small surf lodge in Awrir, Morocco. Wake up to the Atlantic, surf the points of Taghazout Bay, and gather for home-cooked tagine on the rooftop. Lessons, guiding and ocean-view rooms." />
+<link rel="canonical" href="https://siroccosurflodge.com/" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Sirocco Surf Lodge" />
+<meta name="theme-color" content="#33271E" />
+
+<link rel="icon" type="image/svg+xml" href="/brand_assets/favicon.svg" />
+
+<meta property="og:type" content="business.business" />
+<meta property="og:site_name" content="Sirocco Surf Lodge" />
+<meta property="og:url" content="https://siroccosurflodge.com/" />
+<meta property="og:title" content="Sirocco Surf Lodge — Awrir, Morocco" />
+<meta property="og:description" content="A small surf lodge above Taghazout Bay. Surf before breakfast, feast at sunset, sleep to the sound of the Atlantic." />
+<meta property="og:image" content="https://siroccosurflodge.com/media/IMG_6642.jpg" />
+<meta property="og:image:width" content="1024" />
+<meta property="og:image:height" content="720" />
+<meta property="og:image:alt" content="Golden-hour beach below Sirocco Surf Lodge, Awrir" />
+<meta property="og:locale" content="en_US" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Sirocco Surf Lodge — Awrir, Morocco" />
+<meta name="twitter:description" content="Surf before breakfast, feast at sunset, sleep to the sound of the Atlantic." />
+<meta name="twitter:image" content="https://siroccosurflodge.com/media/IMG_6642.jpg" />
+<meta name="twitter:image:alt" content="Golden-hour beach below Sirocco Surf Lodge" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Sirocco Surf Lodge",
+  "description": "A small surf lodge in Awrir, Morocco, offering surf lessons, guiding, half-board Moroccan meals and ocean-view rooms above Taghazout Bay.",
+  "url": "https://siroccosurflodge.com",
+  "image": "https://siroccosurflodge.com/media/IMG_6642.jpg",
+  "priceRange": "€€",
+  "telephone": "+212600000000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Route d'Imi Ouaddar",
+    "addressLocality": "Awrir (Aourir)",
+    "addressRegion": "Souss-Massa",
+    "postalCode": "80000",
+    "addressCountry": "MA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 30.5169, "longitude": -9.6678 },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Surf lessons & guiding" },
+    { "@type": "LocationFeatureSpecification", "name": "Rooftop terrace" },
+    { "@type": "LocationFeatureSpecification", "name": "Home-cooked half board" },
+    { "@type": "LocationFeatureSpecification", "name": "Board & wetsuit rental" }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper:    '#FBF7EF',
+          sand:     '#F4ECDD',
+          plaster:  '#EAD9C2',
+          terra:    '#B85C38',
+          clay:     '#C4673B',
+          iron:     '#C9512B',
+          teal:     '#2E6F6E',
+          tealDeep: '#1F4E4D',
+          tealLite: '#3E8C84',
+          sun:      '#E2A24A',
+          ink:      '#33271E',
+          ink2:     '#5A4A3B',
+          muted:    '#8A7A68',
+        },
+        fontFamily: {
+          display: ['Fraunces', 'Georgia', 'serif'],
+          body:    ['Outfit', 'system-ui', 'sans-serif'],
+        },
+        borderRadius: { '4xl': '2rem' },
+      }
+    }
+  }
+</script>
+<style>
+  :root{
+    --paper:#FBF7EF; --sand:#F4ECDD; --plaster:#EAD9C2; --ink:#33271E;
+    --terra:#B85C38; --iron:#C9512B; --teal:#2E6F6E; --muted:#8A7A68; --sun:#E2A24A;
+    --shadow-warm: 0 1px 2px rgba(51,39,30,.04), 0 8px 24px -8px rgba(51,39,30,.18), 0 24px 48px -24px rgba(184,92,56,.22);
+    --shadow-float: 0 2px 4px rgba(51,39,30,.05), 0 18px 40px -12px rgba(51,39,30,.28), 0 40px 80px -32px rgba(31,78,77,.22);
+  }
+  *{ -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+  html{ scroll-behavior:smooth; }
+  section[id]{ scroll-margin-top:78px; }
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:'Outfit',system-ui,sans-serif; font-weight:400; line-height:1.7;
+    font-size:16px; overflow-x:hidden;
+  }
+  ::selection{ background:var(--terra); color:#fff; }
+
+  .font-display{ font-family:'Fraunces',Georgia,serif; }
+  .display{ font-family:'Fraunces',Georgia,serif; font-weight:500; letter-spacing:-0.03em; line-height:1.02; }
+  .kicker{
+    font-family:'Outfit',sans-serif; font-weight:500; font-size:12px;
+    letter-spacing:.26em; text-transform:uppercase;
+  }
+  .lead{ font-size:1.22rem; line-height:1.65; color:var(--ink2); }
+
+  /* paper grain overlay */
+  .grain::before{
+    content:""; position:fixed; inset:0; z-index:60; pointer-events:none; opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+    mix-blend-mode:multiply;
+  }
+
+  /* sun-glow radial fields */
+  .glow-sand{
+    background:
+      radial-gradient(900px 520px at 82% -8%, rgba(226,162,74,.26), transparent 60%),
+      radial-gradient(760px 520px at 8% 8%, rgba(184,92,56,.10), transparent 55%),
+      var(--paper);
+  }
+  .glow-teal{
+    background:
+      radial-gradient(700px 500px at 90% 110%, rgba(46,111,110,.18), transparent 60%),
+      var(--sand);
+  }
+
+  /* image treatment */
+  .img-warm{ filter:saturate(1.03) contrast(1.02); }
+  .ph{ background:linear-gradient(135deg,#EAD9C2,#D9C3A6); }
+
+  /* buttons */
+  .btn{ position:relative; display:inline-flex; align-items:center; gap:.55rem;
+    font-weight:500; letter-spacing:.01em; border-radius:999px; padding:.85rem 1.6rem;
+    transition:transform .35s cubic-bezier(.2,.9,.25,1.2), box-shadow .35s ease, background-color .3s ease, color .3s ease;
+    will-change:transform; }
+  .btn:active{ transform:translateY(1px) scale(.99); }
+  .btn-primary{ background:var(--terra); color:#fff; box-shadow:0 8px 20px -8px rgba(184,92,56,.6); }
+  .btn-primary:hover{ background:var(--iron); transform:translateY(-2px); box-shadow:0 16px 30px -10px rgba(201,81,43,.6); }
+  .btn-primary:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+  .btn-ghost{ background:rgba(255,255,255,.10); color:#fff; border:1px solid rgba(255,255,255,.45); backdrop-filter:blur(6px); }
+  .btn-ghost:hover{ background:rgba(255,255,255,.2); transform:translateY(-2px); }
+  .btn-ghost:focus-visible{ outline:2px solid #fff; outline-offset:3px; }
+  .btn-ink{ background:var(--ink); color:var(--paper); }
+  .btn-ink:hover{ background:#241b14; transform:translateY(-2px); box-shadow:var(--shadow-warm); }
+  .btn-ink:focus-visible{ outline:2px solid var(--terra); outline-offset:3px; }
+
+  .link-u{ position:relative; }
+  .link-u::after{ content:""; position:absolute; left:0; bottom:-3px; height:1.5px; width:100%;
+    background:currentColor; transform:scaleX(0); transform-origin:left; transition:transform .4s cubic-bezier(.2,.8,.2,1); }
+  .link-u:hover::after{ transform:scaleX(1); }
+
+  /* nav */
+  #nav{ transition:background-color .4s ease, box-shadow .4s ease, color .4s ease, padding .4s ease; }
+  #nav .navlink{ color:inherit; opacity:.85; transition:opacity .25s ease; }
+  #nav .navlink:hover{ opacity:1; }
+  #nav.scrolled{ background:rgba(251,247,239,.86); backdrop-filter:saturate(1.2) blur(12px);
+    box-shadow:0 1px 0 rgba(51,39,30,.07), 0 12px 30px -22px rgba(51,39,30,.5); color:var(--ink); }
+  .wordmark{ font-family:'Fraunces',serif; font-weight:600; letter-spacing:.01em; }
+
+  /* reveal */
+  .reveal{ opacity:0; transform:translateY(26px); transition:opacity .8s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+  .reveal.in{ opacity:1; transform:none; }
+  .reveal[data-d="1"]{ transition-delay:.08s; }
+  .reveal[data-d="2"]{ transition-delay:.16s; }
+  .reveal[data-d="3"]{ transition-delay:.24s; }
+  .reveal[data-d="4"]{ transition-delay:.32s; }
+
+  /* hero load */
+  @keyframes rise{ from{opacity:0; transform:translateY(28px);} to{opacity:1; transform:none;} }
+  @keyframes slowzoom{ from{transform:scale(1.08);} to{transform:scale(1);} }
+  .hero-img{ animation:slowzoom 14s ease-out forwards; }
+  .h-rise{ opacity:0; animation:rise .95s cubic-bezier(.2,.8,.2,1) forwards; }
+
+  /* card */
+  .card{ background:var(--paper); border:1px solid rgba(51,39,30,.08); border-radius:1.25rem;
+    box-shadow:var(--shadow-warm); transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease; }
+  .card:hover{ transform:translateY(-6px); box-shadow:var(--shadow-float); }
+  .imgzoom{ overflow:hidden; }
+  .imgzoom img{ transition:transform .9s cubic-bezier(.2,.8,.2,1); }
+  .imgzoom:hover img{ transform:scale(1.06); }
+
+  .rule{ height:1px; background:linear-gradient(90deg,transparent,rgba(51,39,30,.18),transparent); }
+  .tape{ background:repeating-linear-gradient(45deg, rgba(184,92,56,.12) 0 10px, transparent 10px 20px); }
+
+  /* marquee */
+  .marquee{ display:flex; gap:3rem; width:max-content; animation:scrollx 32s linear infinite; }
+  @keyframes scrollx{ to{ transform:translateX(-50%); } }
+  .marquee-wrap:hover .marquee{ animation-play-state:paused; }
+
+  /* lightbox */
+  #lightbox{ transition:opacity .35s ease; }
+  #lightbox img{ transition:transform .4s ease; }
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal,.h-rise,.hero-img,.marquee{ animation:none!important; transition:none!important; opacity:1!important; transform:none!important; }
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+
+<body class="grain antialiased">
+
+<!-- skip -->
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[80] focus:bg-ink focus:text-paper focus:px-4 focus:py-2 focus:rounded-full">Skip to content</a>
+
+<!-- ================= NAV ================= -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 text-white py-5">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3 group" aria-label="Sirocco Surf Lodge — home">
+      <svg width="40" height="40" viewBox="0 0 48 48" class="shrink-0 transition-transform duration-500 group-hover:rotate-[8deg]" aria-hidden="true">
+        <circle cx="24" cy="20" r="8.5" fill="#C9512B"/>
+        <g stroke="#E2A24A" stroke-width="2.1" stroke-linecap="round">
+          <line x1="24" y1="3.5" x2="24" y2="7"/><line x1="10.4" y1="8.4" x2="13" y2="11"/>
+          <line x1="37.6" y1="8.4" x2="35" y2="11"/><line x1="4.5" y1="20" x2="8" y2="20"/><line x1="43.5" y1="20" x2="40" y2="20"/>
+        </g>
+        <g fill="none" stroke-width="2.4" stroke-linecap="round">
+          <path d="M5 34q4.75 -3.6 9.5 0t9.5 0t9.5 0t9.5 0" stroke="#3E8C84"/>
+          <path d="M5 40.5q4.75 -3.6 9.5 0t9.5 0t9.5 0t9.5 0" stroke="#2E6F6E"/>
+        </g>
+      </svg>
+      <span class="leading-none">
+        <span class="wordmark block text-[1.35rem]">Sirocco</span>
+        <span class="kicker block text-[9px] tracking-[.34em] opacity-70 mt-[3px]">Surf Lodge</span>
+      </span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-9 text-[15px]" aria-label="Primary">
+      <a href="#lodge" class="navlink link-u">The Lodge</a>
+      <a href="#surf" class="navlink link-u">Surf</a>
+      <a href="#stay" class="navlink link-u">Stay</a>
+      <a href="#life" class="navlink link-u">Life Here</a>
+      <a href="#gallery" class="navlink link-u">Gallery</a>
+      <a href="#contact" class="btn btn-primary !py-2.5 !px-5 text-[14px]">Check availability</a>
+    </nav>
+
+    <button id="navToggle" class="lg:hidden inline-flex flex-col gap-[5px] p-2 -mr-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span class="block w-6 h-[2px] bg-current"></span>
+      <span class="block w-6 h-[2px] bg-current"></span>
+      <span class="block w-4 h-[2px] bg-current"></span>
+    </button>
+  </div>
+</header>
+
+<!-- mobile drawer -->
+<div id="mobileMenu" class="fixed inset-0 z-[55] bg-ink text-paper translate-x-full transition-transform duration-500 ease-[cubic-bezier(.2,.8,.2,1)] lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="flex items-center justify-between px-5 py-5">
+    <span class="wordmark text-xl">Sirocco</span>
+    <button id="navClose" class="p-2 -mr-2 text-3xl leading-none" aria-label="Close menu">&times;</button>
+  </div>
+  <nav class="px-6 mt-6 flex flex-col gap-1 font-display text-3xl" aria-label="Mobile">
+    <a href="#lodge" class="mob py-3 border-b border-white/10">The Lodge</a>
+    <a href="#surf" class="mob py-3 border-b border-white/10">Surf</a>
+    <a href="#stay" class="mob py-3 border-b border-white/10">Stay</a>
+    <a href="#life" class="mob py-3 border-b border-white/10">Life Here</a>
+    <a href="#gallery" class="mob py-3 border-b border-white/10">Gallery</a>
+    <a href="#location" class="mob py-3 border-b border-white/10">Location</a>
+  </nav>
+  <div class="px-6 mt-8">
+    <a href="#contact" class="mob btn btn-primary w-full justify-center text-lg">Check availability</a>
+    <p class="mt-6 text-sm text-paper/60 font-body">Awrir · Taghazout Bay · Morocco</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section id="home" class="relative min-h-[100svh] flex items-end overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="/media/IMG_6642.jpg" alt="Surfers and horse riders on the beach below the lodge at golden hour" class="hero-img img-warm w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-teal/20 mix-blend-multiply"></div>
+    <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(51,39,30,.55) 0%, rgba(51,39,30,.08) 32%, rgba(51,39,30,.12) 60%, rgba(51,39,30,.82) 100%);"></div>
+  </div>
+
+  <div class="relative z-10 w-full mx-auto max-w-7xl px-5 sm:px-8 pb-16 sm:pb-20">
+    <p class="h-rise kicker text-white/85 flex items-center gap-3" style="animation-delay:.15s">
+      <span class="inline-block w-8 h-px bg-white/60"></span>Awrir · Taghazout Bay · Morocco
+    </p>
+    <h1 class="h-rise display text-white mt-5 text-[clamp(2.7rem,8vw,6.6rem)] max-w-[16ch]" style="animation-delay:.3s">
+      Wake up to the Atlantic. Surf before breakfast.
+    </h1>
+    <p class="h-rise lead text-white/90 mt-6 max-w-[46ch]" style="animation-delay:.45s">
+      A small, sun-warmed surf lodge above the points of Taghazout Bay — soft beds, home-cooked tagine, and a rooftop made for watching the swell roll in.
+    </p>
+    <div class="h-rise mt-9 flex flex-wrap items-center gap-4" style="animation-delay:.6s">
+      <a href="#contact" class="btn btn-primary">Check availability
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#lodge" class="btn btn-ghost">Explore the lodge</a>
+    </div>
+  </div>
+
+  <!-- bottom info bar -->
+  <div class="h-rise absolute bottom-0 inset-x-0 z-10 hidden md:block" style="animation-delay:.75s">
+    <div class="mx-auto max-w-7xl px-8">
+      <div class="flex items-center justify-between border-t border-white/20 py-4 text-white/80 text-[13px] tracking-wide">
+        <span class="kicker text-[11px]">30.51°N · 9.66°W</span>
+        <span class="flex items-center gap-6">
+          <span>Year-round swell</span><span class="w-px h-3 bg-white/30"></span>
+          <span>Half board included</span><span class="w-px h-3 bg-white/30"></span>
+          <span>5 min to the beach</span>
+        </span>
+        <a href="#lodge" class="flex items-center gap-2 group">Scroll
+          <span class="inline-block animate-bounce">↓</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE STRIP ============ -->
+<div class="bg-ink text-paper/80 py-3 overflow-hidden marquee-wrap select-none">
+  <div class="marquee kicker text-[12px] text-paper/70">
+    <span class="flex gap-12 pr-12">
+      <span>★ Banana Point</span><span>★ Devil's Rock</span><span>★ Crocro</span><span>★ Anchor Point</span><span>★ Sunset feasts</span><span>★ Rooftop yoga</span><span>★ Imsouane day trips</span>
+    </span>
+    <span class="flex gap-12 pr-12" aria-hidden="true">
+      <span>★ Banana Point</span><span>★ Devil's Rock</span><span>★ Crocro</span><span>★ Anchor Point</span><span>★ Sunset feasts</span><span>★ Rooftop yoga</span><span>★ Imsouane day trips</span>
+    </span>
+  </div>
+</div>
+
+<!-- ================= LODGE / ABOUT ================= -->
+<section id="lodge" class="glow-sand relative py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="lg:col-span-6 reveal">
+        <p class="kicker text-terra flex items-center gap-3"><span class="inline-block w-8 h-px bg-terra/50"></span>The Lodge</p>
+        <h2 class="display text-ink mt-5 text-[clamp(2rem,4.5vw,3.6rem)]">A salt-and-sun house at the edge of the village</h2>
+        <p class="mt-6 text-ink2 text-[1.07rem]">
+          Sirocco is named for the warm wind that crosses the Sahara and meets the sea here in Awrir — the little "Banana Village" tucked between Agadir and Taghazout. We're a hand-built lodge of tadelakt plaster, driftwood and terracotta, ten minutes from a dozen world-class point breaks.
+        </p>
+        <p class="mt-4 text-ink2 text-[1.07rem]">
+          There are eight rooms, one long dinner table, and a rooftop that catches every sunset. Come to surf hard or do nothing at all — both are encouraged.
+        </p>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <span class="inline-flex items-center gap-2 rounded-full bg-paper border border-ink/10 px-4 py-2 text-sm shadow-[var(--shadow-warm)]"><span class="text-terra">◌</span> Family-run since 2016</span>
+          <span class="inline-flex items-center gap-2 rounded-full bg-paper border border-ink/10 px-4 py-2 text-sm shadow-[var(--shadow-warm)]"><span class="text-teal">≈</span> All levels welcome</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 reveal" data-d="2">
+        <div class="relative">
+          <div class="imgzoom rounded-[1.5rem] overflow-hidden shadow-[var(--shadow-float)] rotate-[1.2deg]">
+            <img src="/media/IMG_0737.jpg" alt="Whitewashed terrace with potted plants and an ocean view" class="img-warm w-full h-[60vh] object-cover" />
+          </div>
+          <!-- floating stat card -->
+          <div class="absolute -bottom-7 -left-4 sm:-left-8 bg-paper rounded-2xl px-6 py-5 shadow-[var(--shadow-float)] border border-ink/10 -rotate-[2deg]">
+            <p class="display text-4xl text-terra leading-none">300<span class="text-2xl align-top">+</span></p>
+            <p class="kicker text-[10px] text-muted mt-2">days of sun a year</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- stat strip -->
+    <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-px bg-ink/10 rounded-2xl overflow-hidden border border-ink/10 reveal">
+      <div class="bg-paper p-7"><p class="display text-3xl sm:text-4xl text-ink">5&nbsp;min</p><p class="kicker text-[10px] text-muted mt-2">walk to the sand</p></div>
+      <div class="bg-paper p-7"><p class="display text-3xl sm:text-4xl text-ink">12+</p><p class="kicker text-[10px] text-muted mt-2">breaks within reach</p></div>
+      <div class="bg-paper p-7"><p class="display text-3xl sm:text-4xl text-ink">8</p><p class="kicker text-[10px] text-muted mt-2">rooms, one big table</p></div>
+      <div class="bg-paper p-7"><p class="display text-3xl sm:text-4xl text-ink">21°C</p><p class="kicker text-[10px] text-muted mt-2">average water temp</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SURF ================= -->
+<section id="surf" class="bg-ink text-paper relative py-24 sm:py-32 overflow-hidden">
+  <div class="absolute inset-0 opacity-[.5]" style="background:radial-gradient(700px 400px at 85% 0%, rgba(226,162,74,.22), transparent 60%), radial-gradient(600px 400px at 0% 100%, rgba(46,111,110,.25), transparent 55%);"></div>
+  <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 items-end">
+      <div class="lg:col-span-7 reveal">
+        <p class="kicker text-sun flex items-center gap-3"><span class="inline-block w-8 h-px bg-sun/50"></span>The Surf</p>
+        <h2 class="display mt-5 text-[clamp(2rem,5vw,4rem)]">From first whitewater<br>to head-high points</h2>
+      </div>
+      <div class="lg:col-span-5 reveal" data-d="2">
+        <p class="text-paper/75 text-[1.07rem]">Taghazout Bay is a right-hander's paradise — long, peeling, forgiving. Our guides read the swell every morning and put you on the wave that fits your level, whether that's your very first pop-up or a dawn patrol at the points.</p>
+      </div>
+    </div>
+
+    <!-- package cards -->
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <article class="reveal group rounded-2xl border border-white/12 bg-white/[.04] p-7 hover:bg-white/[.07] hover:-translate-y-1.5 transition-[transform,background-color] duration-500">
+        <span class="kicker text-[10px] text-sun">01</span>
+        <h3 class="font-display text-2xl mt-3">Beginner lessons</h3>
+        <p class="mt-3 text-paper/70 text-[.97rem]">Small groups, soft boards, patient instructors. Stand up on day one on the gentle beach breaks.</p>
+        <p class="mt-5 kicker text-[11px] text-paper/55">from €35 / session</p>
+      </article>
+      <article class="reveal group rounded-2xl border border-white/12 bg-white/[.04] p-7 hover:bg-white/[.07] hover:-translate-y-1.5 transition-[transform,background-color] duration-500" data-d="1">
+        <span class="kicker text-[10px] text-sun">02</span>
+        <h3 class="font-display text-2xl mt-3">Improver coaching</h3>
+        <p class="mt-3 text-paper/70 text-[.97rem]">Video analysis, turns and trimming. Break the plateau and start linking sections with confidence.</p>
+        <p class="mt-5 kicker text-[11px] text-paper/55">from €45 / session</p>
+      </article>
+      <article class="reveal group rounded-2xl border border-white/12 bg-white/[.04] p-7 hover:bg-white/[.07] hover:-translate-y-1.5 transition-[transform,background-color] duration-500" data-d="2">
+        <span class="kicker text-[10px] text-sun">03</span>
+        <h3 class="font-display text-2xl mt-3">Surf guiding</h3>
+        <p class="mt-3 text-paper/70 text-[.97rem]">Already independent? We drive, you surf. Daily transfers to whichever point is firing.</p>
+        <p class="mt-5 kicker text-[11px] text-paper/55">from €30 / day</p>
+      </article>
+      <article class="reveal group rounded-2xl border border-white/12 bg-white/[.04] p-7 hover:bg-white/[.07] hover:-translate-y-1.5 transition-[transform,background-color] duration-500" data-d="3">
+        <span class="kicker text-[10px] text-sun">04</span>
+        <h3 class="font-display text-2xl mt-3">Board &amp; wetsuit rental</h3>
+        <p class="mt-3 text-paper/70 text-[.97rem]">A quiver of shapes from foamies to performance shortboards. Swap any time, all week.</p>
+        <p class="mt-5 kicker text-[11px] text-paper/55">from €12 / day</p>
+      </article>
+    </div>
+
+    <!-- nearby spots + feature image -->
+    <div class="mt-16 grid lg:grid-cols-12 gap-8 items-stretch">
+      <div class="lg:col-span-7 reveal">
+        <p class="kicker text-paper/55 mb-5">Breaks we surf from the door</p>
+        <ul class="divide-y divide-white/10 border-y border-white/10">
+          <li class="flex items-center justify-between py-4"><span class="font-display text-xl">Banana Point</span><span class="kicker text-[11px] text-tealLite">Beginner · 10 min</span></li>
+          <li class="flex items-center justify-between py-4"><span class="font-display text-xl">Devil's Rock</span><span class="kicker text-[11px] text-sun">Improver · 8 min</span></li>
+          <li class="flex items-center justify-between py-4"><span class="font-display text-xl">Crocro</span><span class="kicker text-[11px] text-sun">Improver · 12 min</span></li>
+          <li class="flex items-center justify-between py-4"><span class="font-display text-xl">Anchor Point</span><span class="kicker text-[11px] text-iron">Advanced · 15 min</span></li>
+          <li class="flex items-center justify-between py-4"><span class="font-display text-xl">Imsouane Bay</span><span class="kicker text-[11px] text-tealLite">All levels · day trip</span></li>
+        </ul>
+      </div>
+      <div class="lg:col-span-5 reveal" data-d="2">
+        <div class="imgzoom h-full rounded-2xl overflow-hidden shadow-[var(--shadow-float)] min-h-[280px]">
+          <img src="/media/IMG_0476.jpg" alt="Two surfboards seen through a bamboo-shaded window at the lodge" class="img-warm w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STAY ================= -->
+<section id="stay" class="glow-sand py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="max-w-3xl reveal">
+      <p class="kicker text-terra flex items-center gap-3"><span class="inline-block w-8 h-px bg-terra/50"></span>Stay</p>
+      <h2 class="display text-ink mt-5 text-[clamp(2rem,5vw,4rem)]">Cool plaster rooms, warm woollen blankets</h2>
+      <p class="lead mt-6">Every room is hand-finished in tadelakt and shaded against the afternoon sun. Rates include breakfast, a home-cooked dinner, and all the mint tea you can drink.</p>
+    </div>
+
+    <div class="mt-14 grid md:grid-cols-3 gap-6">
+      <!-- room 1 -->
+      <article class="card overflow-hidden flex flex-col">
+        <div class="imgzoom h-60"><img src="/media/IMG_0483-2.jpg" alt="Double bed with rolled towels in a warm plaster room" class="img-warm w-full h-full object-cover"></div>
+        <div class="p-6 flex flex-col grow">
+          <div class="flex items-baseline justify-between gap-3">
+            <h3 class="font-display text-2xl text-ink">Shared dorm</h3>
+            <span class="kicker text-[11px] text-muted whitespace-nowrap">from €28</span>
+          </div>
+          <p class="mt-3 text-ink2 text-[.97rem] grow">Four hand-built bunks, lockers and a sea breeze. The friendliest (and best-value) way to land in Awrir.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-[11px] kicker text-muted">
+            <span class="rounded-full bg-sand px-3 py-1">4 beds</span><span class="rounded-full bg-sand px-3 py-1">Shared bath</span><span class="rounded-full bg-sand px-3 py-1">Half board</span>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-terra font-medium link-u w-max">Reserve a bunk →</a>
+        </div>
+      </article>
+      <!-- room 2 (featured) -->
+      <article class="card overflow-hidden flex flex-col ring-1 ring-terra/30 md:-translate-y-3">
+        <div class="relative imgzoom h-60">
+          <img src="/media/IMG_0537.jpg" alt="Private double room with white linen and a wall lamp" class="img-warm w-full h-full object-cover">
+          <span class="absolute top-4 left-4 kicker text-[10px] bg-terra text-white px-3 py-1.5 rounded-full shadow">Most loved</span>
+        </div>
+        <div class="p-6 flex flex-col grow">
+          <div class="flex items-baseline justify-between gap-3">
+            <h3 class="font-display text-2xl text-ink">Private double</h3>
+            <span class="kicker text-[11px] text-muted whitespace-nowrap">from €64</span>
+          </div>
+          <p class="mt-3 text-ink2 text-[.97rem] grow">A quiet double with crisp linen, a reading nook and an ensuite rain shower. Your calm base between sessions.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-[11px] kicker text-muted">
+            <span class="rounded-full bg-sand px-3 py-1">Queen bed</span><span class="rounded-full bg-sand px-3 py-1">Ensuite</span><span class="rounded-full bg-sand px-3 py-1">Half board</span>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-terra font-medium link-u w-max">Reserve the double →</a>
+        </div>
+      </article>
+      <!-- room 3 -->
+      <article class="card overflow-hidden flex flex-col">
+        <div class="imgzoom h-60"><img src="/media/IMG_0769-2.jpg" alt="Private balcony with a terracotta pot and ocean view" class="img-warm w-full h-full object-cover"></div>
+        <div class="p-6 flex flex-col grow">
+          <div class="flex items-baseline justify-between gap-3">
+            <h3 class="font-display text-2xl text-ink">Ocean-view room</h3>
+            <span class="kicker text-[11px] text-muted whitespace-nowrap">from €86</span>
+          </div>
+          <p class="mt-3 text-ink2 text-[.97rem] grow">Our top room: a private balcony over the bay, teal shutters thrown open to the swell and the sound of the sea.</p>
+          <div class="mt-5 flex flex-wrap gap-2 text-[11px] kicker text-muted">
+            <span class="rounded-full bg-sand px-3 py-1">Sea view</span><span class="rounded-full bg-sand px-3 py-1">Balcony</span><span class="rounded-full bg-sand px-3 py-1">Half board</span>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-terra font-medium link-u w-max">Reserve the view →</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- amenities banner -->
+    <div class="mt-12 grid sm:grid-cols-12 gap-6 items-center reveal">
+      <div class="sm:col-span-4 imgzoom rounded-2xl overflow-hidden h-56 shadow-[var(--shadow-warm)]">
+        <img src="/media/IMG_1908.jpg" alt="Rainfall shower against a terracotta tadelakt wall" class="img-warm w-full h-full object-cover">
+      </div>
+      <div class="sm:col-span-8">
+        <p class="kicker text-muted mb-4">In every stay</p>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-y-4 gap-x-6 text-ink2">
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Rain showers</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Daily breakfast</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Sunset dinner</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Fast Wi-Fi</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Board storage</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Airport pickup</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Rooftop yoga</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Laundry</span>
+          <span class="flex items-center gap-2"><span class="text-terra">✦</span> Bottomless mint tea</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIFE HERE ================= -->
+<section id="life" class="glow-teal py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="max-w-3xl reveal">
+      <p class="kicker text-teal flex items-center gap-3"><span class="inline-block w-8 h-px bg-teal/50"></span>Life Here</p>
+      <h2 class="display text-ink mt-5 text-[clamp(2rem,5vw,4rem)]">A day, the Sirocco way</h2>
+    </div>
+
+    <!-- day timeline -->
+    <div class="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <article class="reveal">
+        <div class="imgzoom rounded-2xl overflow-hidden h-56 shadow-[var(--shadow-warm)]">
+          <img src="/media/IMG_6639.jpg" alt="Sunlit tiled stairway with driftwood gate" class="img-warm w-full h-full object-cover"></div>
+        <p class="kicker text-[11px] text-terra mt-5">06:30 · Dawn</p>
+        <h3 class="font-display text-xl text-ink mt-1">Dawn patrol</h3>
+        <p class="text-ink2 text-[.95rem] mt-1">Coffee on the roof, a glance at the swell, then down the tiled steps to glassy morning lines.</p>
+      </article>
+      <article class="reveal" data-d="1">
+        <div class="imgzoom rounded-2xl overflow-hidden h-56 shadow-[var(--shadow-warm)]">
+          <img src="/media/IMG_7647.jpeg" alt="Long communal table set with Moroccan plates and bread" class="img-warm w-full h-full object-cover"></div>
+        <p class="kicker text-[11px] text-terra mt-5">13:00 · Midday</p>
+        <h3 class="font-display text-xl text-ink mt-1">The long table</h3>
+        <p class="text-ink2 text-[.95rem] mt-1">Fresh bread, salads and stories from the line-up, shared family-style with the whole house.</p>
+      </article>
+      <article class="reveal" data-d="2">
+        <div class="imgzoom rounded-2xl overflow-hidden h-56 shadow-[var(--shadow-warm)]">
+          <img src="/media/IMG_0764.jpg" alt="Rooftop sofa looking out to the ocean through orange ironwork" class="img-warm w-full h-full object-cover"></div>
+        <p class="kicker text-[11px] text-terra mt-5">17:00 · Golden hour</p>
+        <h3 class="font-display text-xl text-ink mt-1">Roof &amp; cushions</h3>
+        <p class="text-ink2 text-[.95rem] mt-1">Sink into the terrace, salt still in your hair, and watch the light go amber over the bay.</p>
+      </article>
+      <article class="reveal" data-d="3">
+        <div class="imgzoom rounded-2xl overflow-hidden h-56 shadow-[var(--shadow-warm)]">
+          <img src="/media/IMG_7746.jpeg" alt="A tagine being served at the communal dinner table" class="img-warm w-full h-full object-cover"></div>
+        <p class="kicker text-[11px] text-terra mt-5">20:00 · Night</p>
+        <h3 class="font-display text-xl text-ink mt-1">Tagine night</h3>
+        <p class="text-ink2 text-[.95rem] mt-1">The lid comes off a steaming tagine and the table goes quiet — then loud again, late into the night.</p>
+      </article>
+    </div>
+
+    <!-- excursions split -->
+    <div class="mt-16 grid lg:grid-cols-12 gap-6 items-stretch">
+      <div class="lg:col-span-5 reveal rounded-2xl bg-ink text-paper p-9 flex flex-col justify-between">
+        <div>
+          <p class="kicker text-sun">Beyond the surf</p>
+          <h3 class="font-display text-3xl mt-4">Days off, well spent</h3>
+          <p class="text-paper/75 mt-4">When the ocean's flat we go looking for the good stuff — and we know exactly where it hides.</p>
+        </div>
+        <ul class="mt-8 space-y-3 text-paper/85">
+          <li class="flex items-center gap-3"><span class="text-tealLite">→</span> Sahara dune treks &amp; sandboarding</li>
+          <li class="flex items-center gap-3"><span class="text-tealLite">→</span> Paradise Valley waterfalls</li>
+          <li class="flex items-center gap-3"><span class="text-tealLite">→</span> Tamraght skatepark sessions</li>
+          <li class="flex items-center gap-3"><span class="text-tealLite">→</span> Souk runs &amp; Agadir medina</li>
+        </ul>
+      </div>
+      <div class="lg:col-span-4 reveal" data-d="1">
+        <div class="imgzoom rounded-2xl overflow-hidden h-full min-h-[260px] shadow-[var(--shadow-float)]">
+          <img src="/media/IMG_1523.jpeg" alt="Two trekkers climbing a Saharan sand dune" class="img-warm w-full h-full object-cover"></div>
+      </div>
+      <div class="lg:col-span-3 reveal" data-d="2">
+        <div class="imgzoom rounded-2xl overflow-hidden h-full min-h-[260px] shadow-[var(--shadow-float)]">
+          <img src="/media/IMG_0843.jpg" alt="A skater carving a colourful mural skatepark under a palm" class="img-warm w-full h-full object-cover"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FULL-WIDTH QUOTE BAND ============ -->
+<section class="relative py-28 sm:py-36 overflow-hidden">
+  <img src="/media/IMG_0759.jpg" alt="Terrace lounge with beige sofas and a cactus" class="absolute inset-0 w-full h-full object-cover img-warm">
+  <div class="absolute inset-0 bg-ink/55"></div>
+  <div class="absolute inset-0 bg-teal/15 mix-blend-multiply"></div>
+  <blockquote class="relative mx-auto max-w-4xl px-6 text-center reveal">
+    <p class="display text-paper text-[clamp(1.7rem,4.2vw,3rem)] leading-[1.15]">“We came for a week of waves and left having found a second home — sand in everything, friends from six countries, and a sunset we still talk about.”</p>
+    <footer class="kicker text-paper/70 mt-7 text-[12px]">Lena &amp; Tom · Berlin</footer>
+  </blockquote>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="glow-sand py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-6 reveal">
+      <div>
+        <p class="kicker text-terra flex items-center gap-3"><span class="inline-block w-8 h-px bg-terra/50"></span>Gallery</p>
+        <h2 class="display text-ink mt-5 text-[clamp(2rem,5vw,4rem)]">Postcards from the house</h2>
+      </div>
+      <p class="text-ink2 max-w-sm">Real corners of the lodge and the coast around it. Tap any frame to look closer.</p>
+    </div>
+
+    <div class="mt-12 [column-count:1] sm:[column-count:2] lg:[column-count:3] [column-gap:1.25rem] reveal">
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_0764.jpg" data-cap="Rooftop terrace over the bay">
+        <img src="/media/IMG_0764.jpg" alt="Rooftop sofa with ocean view through orange ironwork" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_0769-2.jpg" data-cap="Balcony, driftwood &amp; teal shutters">
+        <img src="/media/IMG_0769-2.jpg" alt="Balcony with terracotta pot and teal shutter" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_8239.jpeg" data-cap="Banana Village market run">
+        <img src="/media/IMG_8239.jpeg" alt="Local fruit market with a cyclist passing" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_0737.jpg" data-cap="Plaster terrace with a sea view">
+        <img src="/media/IMG_0737.jpg" alt="Whitewashed terrace with mask and plants over the sea" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_6642.jpg" data-cap="Golden hour on the home beach">
+        <img src="/media/IMG_6642.jpg" alt="Surfers and horses on the beach at golden hour" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_0476.jpg" data-cap="Boards waiting by the window">
+        <img src="/media/IMG_0476.jpg" alt="Surfboards behind a bamboo-shaded window" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_6639.jpg" data-cap="Steps down to the morning surf">
+        <img src="/media/IMG_6639.jpg" alt="Golden tiled stairway with driftwood gate" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_7746.jpeg" data-cap="Tagine night at the long table">
+        <img src="/media/IMG_7746.jpeg" alt="A tagine served at the communal table" class="img-warm w-full"></button>
+      <button class="gitem mb-5 block w-full imgzoom rounded-xl overflow-hidden shadow-[var(--shadow-warm)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-terra" data-full="/media/IMG_1523.jpeg" data-cap="Dune trek on a flat day">
+        <img src="/media/IMG_1523.jpeg" alt="Two trekkers climbing a sand dune" class="img-warm w-full"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOCATION ================= -->
+<section id="location" class="bg-sand py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div class="reveal">
+        <p class="kicker text-terra flex items-center gap-3"><span class="inline-block w-8 h-px bg-terra/50"></span>Find us</p>
+        <h2 class="display text-ink mt-5 text-[clamp(2rem,4.5vw,3.6rem)]">Awrir — the village between Agadir &amp; Taghazout</h2>
+        <p class="mt-6 text-ink2 text-[1.07rem]">Locals call it Banana Village for the roadside stalls heavy with fruit. You'll find us just off the coast road, a five-minute walk from the sand and a short hop from every break in the bay.</p>
+
+        <div class="mt-8 grid sm:grid-cols-2 gap-5">
+          <div class="rounded-xl bg-paper border border-ink/10 p-5 shadow-[var(--shadow-warm)]">
+            <p class="kicker text-[10px] text-muted">Getting here</p>
+            <p class="mt-2 text-ink">≈ 25 min from Agadir<br>Al Massira Airport (AGA)</p>
+          </div>
+          <div class="rounded-xl bg-paper border border-ink/10 p-5 shadow-[var(--shadow-warm)]">
+            <p class="kicker text-[10px] text-muted">Address</p>
+            <p class="mt-2 text-ink">Route d'Imi Ouaddar<br>Awrir, Souss-Massa, Morocco</p>
+          </div>
+        </div>
+
+        <div class="mt-6 imgzoom rounded-2xl overflow-hidden h-52 shadow-[var(--shadow-warm)]">
+          <img src="/media/IMG_8239.jpeg" alt="Fruit market in Awrir village with a passing cyclist" class="img-warm w-full h-full object-cover">
+        </div>
+      </div>
+
+      <div class="reveal" data-d="2">
+        <div class="rounded-2xl overflow-hidden shadow-[var(--shadow-float)] border border-ink/10 bg-paper">
+          <iframe
+            title="Map of Awrir, Morocco"
+            class="w-full h-[460px] lg:h-[620px] block"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-9.7200%2C30.4900%2C-9.6100%2C30.5500&amp;layer=mapnik&amp;marker=30.5169%2C-9.6678"
+            style="filter:sepia(.18) saturate(1.05); border:0;"></iframe>
+          <div class="flex items-center justify-between px-5 py-4">
+            <span class="kicker text-[11px] text-muted">30.5169°N, 9.6678°W</span>
+            <a href="https://www.openstreetmap.org/?mlat=30.5169&mlon=-9.6678#map=14/30.5169/-9.6678" target="_blank" rel="noopener" class="text-terra font-medium link-u text-sm">Open in maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="glow-sand py-24 sm:py-32">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="kicker text-terra">Guestbook</p>
+      <h2 class="display text-ink mt-4 text-[clamp(2rem,4.5vw,3.4rem)]">What the house says about us</h2>
+    </div>
+    <div class="mt-14 grid md:grid-cols-3 gap-6">
+      <figure class="reveal card p-7">
+        <div class="text-terra text-xl">★★★★★</div>
+        <blockquote class="mt-4 text-ink2 text-[1.02rem]">“Best week of my year. I went from never standing up to catching green waves at Crocro — and the dinners alone were worth the trip.”</blockquote>
+        <figcaption class="mt-6 kicker text-[11px] text-muted">Sofia M. · Lisbon</figcaption>
+      </figure>
+      <figure class="reveal card p-7" data-d="1">
+        <div class="text-terra text-xl">★★★★★</div>
+        <blockquote class="mt-4 text-ink2 text-[1.02rem]">“The most relaxed surf lodge I've stayed at. Small enough that you know everyone by day two. That rooftop at sunset is unreal.”</blockquote>
+        <figcaption class="mt-6 kicker text-[11px] text-muted">Jonas K. · Amsterdam</figcaption>
+      </figure>
+      <figure class="reveal card p-7" data-d="2">
+        <div class="text-terra text-xl">★★★★★</div>
+        <blockquote class="mt-4 text-ink2 text-[1.02rem]">“Guides who actually care about your surfing, food that tastes like someone's grandmother made it, and a bed you sink into. Booked again already.”</blockquote>
+        <figcaption class="mt-6 kicker text-[11px] text-muted">Aisha R. · London</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOKING / CONTACT ================= -->
+<section id="contact" class="bg-ink text-paper py-24 sm:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 opacity-60" style="background:radial-gradient(800px 480px at 90% 0%, rgba(226,162,74,.20), transparent 60%), radial-gradient(620px 420px at -5% 100%, rgba(46,111,110,.28), transparent 55%);"></div>
+  <div class="relative mx-auto max-w-7xl px-5 sm:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+      <div class="reveal">
+        <p class="kicker text-sun flex items-center gap-3"><span class="inline-block w-8 h-px bg-sun/50"></span>Book your stay</p>
+        <h2 class="display mt-5 text-[clamp(2.2rem,5vw,4rem)]">Come surf with us</h2>
+        <p class="lead text-paper/80 mt-6 max-w-md">Tell us when you'd like to come and what you're after. We'll reply within a day with availability and a plan for your week.</p>
+
+        <div class="mt-10 space-y-5">
+          <a href="mailto:hello@siroccosurflodge.com" class="flex items-center gap-4 group w-max">
+            <span class="grid place-items-center w-11 h-11 rounded-full bg-white/10 group-hover:bg-terra transition-colors">✉</span>
+            <span><span class="block kicker text-[10px] text-paper/55">Email</span><span class="link-u">hello@siroccosurflodge.com</span></span>
+          </a>
+          <a href="https://wa.me/212600000000" target="_blank" rel="noopener" class="flex items-center gap-4 group w-max">
+            <span class="grid place-items-center w-11 h-11 rounded-full bg-white/10 group-hover:bg-tealLite transition-colors">✆</span>
+            <span><span class="block kicker text-[10px] text-paper/55">WhatsApp</span><span class="link-u">+212 600 000 000</span></span>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="flex items-center gap-4 group w-max">
+            <span class="grid place-items-center w-11 h-11 rounded-full bg-white/10 group-hover:bg-sun transition-colors">◉</span>
+            <span><span class="block kicker text-[10px] text-paper/55">Instagram</span><span class="link-u">@siroccosurflodge</span></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal" data-d="2">
+        <form id="bookingForm" class="bg-white/[.05] border border-white/12 rounded-2xl p-7 sm:p-8 backdrop-blur-sm" novalidate>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <label class="block">
+              <span class="kicker text-[10px] text-paper/60">Name</span>
+              <input required name="name" type="text" placeholder="Your name" class="mt-2 w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-paper placeholder-paper/40 focus:outline-none focus:border-terra focus:ring-1 focus:ring-terra transition" />
+            </label>
+            <label class="block">
+              <span class="kicker text-[10px] text-paper/60">Email</span>
+              <input required name="email" type="email" placeholder="you@email.com" class="mt-2 w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-paper placeholder-paper/40 focus:outline-none focus:border-terra focus:ring-1 focus:ring-terra transition" />
+            </label>
+            <label class="block">
+              <span class="kicker text-[10px] text-paper/60">Arrive</span>
+              <input name="from" type="date" class="mt-2 w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-paper/90 focus:outline-none focus:border-terra focus:ring-1 focus:ring-terra transition [color-scheme:dark]" />
+            </label>
+            <label class="block">
+              <span class="kicker text-[10px] text-paper/60">Depart</span>
+              <input name="to" type="date" class="mt-2 w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-paper/90 focus:outline-none focus:border-terra focus:ring-1 focus:ring-terra transition [color-scheme:dark]" />
+            </label>
+          </div>
+          <label class="block mt-5">
+            <span class="kicker text-[10px] text-paper/60">I'm interested in</span>
+            <select name="package" class="mt-2 w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-paper/90 focus:outline-none focus:border-terra focus:ring-1 focus:ring-terra transition [color-scheme:dark]">
+              <option>Surf &amp; stay package</option>
+              <option>Beginner lessons</option>
+              <option>Improver coaching</option>
+              <option>Surf guiding only</option>
+              <option>Just a room</option>
+            </select>
+          </label>
+          <label class="block mt-5">
+            <span class="kicker text-[10px] text-paper/60">Anything else?</span>
+            <textarea name="msg" rows="3" placeholder="Group size, surf level, questions…" class="mt-2 w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-paper placeholder-paper/40 focus:outline-none focus:border-terra focus:ring-1 focus:ring-terra transition resize-none"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary w-full justify-center mt-6 text-base">Send enquiry</button>
+          <p id="formNote" class="hidden mt-4 text-center text-tealLite text-sm">Thanks! This is a demo form — in production this would land in the lodge's inbox. We'd be in touch within a day. 🤙</p>
+          <p class="mt-4 text-center text-[12px] text-paper/45">No deposit to enquire · Free cancellation up to 7 days before</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-[#241b14] text-paper/80">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 py-16">
+    <div class="grid md:grid-cols-12 gap-10">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3">
+          <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="20" r="8.5" fill="#C9512B"/>
+            <g stroke="#E2A24A" stroke-width="2.1" stroke-linecap="round"><line x1="24" y1="3.5" x2="24" y2="7"/><line x1="10.4" y1="8.4" x2="13" y2="11"/><line x1="37.6" y1="8.4" x2="35" y2="11"/><line x1="4.5" y1="20" x2="8" y2="20"/><line x1="43.5" y1="20" x2="40" y2="20"/></g>
+            <g fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M5 34q4.75 -3.6 9.5 0t9.5 0t9.5 0t9.5 0" stroke="#3E8C84"/><path d="M5 40.5q4.75 -3.6 9.5 0t9.5 0t9.5 0t9.5 0" stroke="#2E6F6E"/></g>
+          </svg>
+          <span><span class="wordmark block text-xl text-paper">Sirocco</span><span class="kicker block text-[9px] tracking-[.34em] text-paper/50">Surf Lodge</span></span>
+        </div>
+        <p class="mt-5 max-w-xs text-paper/65 text-[.95rem]">Surf, sleep &amp; feast above Taghazout Bay. A small lodge in Awrir, Morocco — all levels, all year.</p>
+      </div>
+      <nav class="md:col-span-2" aria-label="Footer">
+        <p class="kicker text-[10px] text-paper/45 mb-4">Explore</p>
+        <ul class="space-y-2 text-[.95rem]">
+          <li><a href="#lodge" class="link-u">The Lodge</a></li>
+          <li><a href="#surf" class="link-u">Surf</a></li>
+          <li><a href="#stay" class="link-u">Stay</a></li>
+          <li><a href="#gallery" class="link-u">Gallery</a></li>
+        </ul>
+      </nav>
+      <div class="md:col-span-2">
+        <p class="kicker text-[10px] text-paper/45 mb-4">Visit</p>
+        <ul class="space-y-2 text-[.95rem]">
+          <li>Awrir (Aourir)</li><li>Souss-Massa</li><li>Morocco</li>
+          <li><a href="#location" class="link-u text-terra">Get directions →</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <p class="kicker text-[10px] text-paper/45 mb-4">Say hello</p>
+        <ul class="space-y-2 text-[.95rem]">
+          <li><a href="mailto:hello@siroccosurflodge.com" class="link-u">hello@siroccosurflodge.com</a></li>
+          <li><a href="https://wa.me/212600000000" class="link-u">+212 600 000 000</a></li>
+          <li><a href="https://instagram.com" class="link-u">@siroccosurflodge</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rule my-10 opacity-60"></div>
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-[12.5px] text-paper/55">
+      <p>© 2026 Sirocco Surf Lodge. All rights reserved.</p>
+      <p class="kicker text-[10px]">Demo site · Designed &amp; built for a volunteer application</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div id="lightbox" class="fixed inset-0 z-[70] hidden opacity-0 bg-ink/92 backdrop-blur-sm place-items-center p-5" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button id="lbClose" class="absolute top-5 right-6 text-paper text-4xl leading-none hover:text-terra transition-colors" aria-label="Close">&times;</button>
+  <figure class="max-w-5xl w-full text-center">
+    <img id="lbImg" src="" alt="" class="max-h-[80vh] w-auto mx-auto rounded-lg shadow-2xl" />
+    <figcaption id="lbCap" class="kicker text-paper/70 text-[12px] mt-5"></figcaption>
+  </figure>
+</div>
+
+<script>
+(function(){
+  // nav scroll state
+  var nav = document.getElementById('nav');
+  var onScroll = function(){ nav.classList.toggle('scrolled', window.scrollY > 40); };
+  onScroll(); window.addEventListener('scroll', onScroll, { passive:true });
+
+  // mobile menu
+  var menu = document.getElementById('mobileMenu');
+  var openBtn = document.getElementById('navToggle');
+  var closeBtn = document.getElementById('navClose');
+  var setMenu = function(open){
+    menu.style.transform = open ? 'translateX(0)' : '';
+    openBtn.setAttribute('aria-expanded', open ? 'true':'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  openBtn.addEventListener('click', function(){ setMenu(true); });
+  closeBtn.addEventListener('click', function(){ setMenu(false); });
+  Array.prototype.forEach.call(document.querySelectorAll('.mob'), function(a){
+    a.addEventListener('click', function(){ setMenu(false); });
+  });
+
+  // reveal on scroll
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold:0.12, rootMargin:'0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // lightbox
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCap = document.getElementById('lbCap');
+  var showLb = function(src, cap, alt){
+    lbImg.src = src; lbImg.alt = alt || ''; lbCap.innerHTML = cap || '';
+    lb.classList.remove('hidden'); lb.style.display='grid';
+    requestAnimationFrame(function(){ lb.style.opacity = 1; });
+    document.body.style.overflow='hidden';
+  };
+  var hideLb = function(){
+    lb.style.opacity = 0;
+    setTimeout(function(){ lb.classList.add('hidden'); lb.style.display='none'; lbImg.src=''; }, 350);
+    document.body.style.overflow='';
+  };
+  document.querySelectorAll('.gitem').forEach(function(b){
+    b.addEventListener('click', function(){
+      showLb(b.getAttribute('data-full'), b.getAttribute('data-cap'), b.querySelector('img').alt);
+    });
+  });
+  document.getElementById('lbClose').addEventListener('click', hideLb);
+  lb.addEventListener('click', function(e){ if(e.target===lb) hideLb(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape'){ hideLb(); setMenu(false); } });
+
+  // booking form (demo)
+  var form = document.getElementById('bookingForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    document.getElementById('formNote').classList.remove('hidden');
+    form.querySelector('button[type=submit]').textContent = 'Enquiry sent ✓';
+  });
+})();
+</script>
+</body>
+</html>

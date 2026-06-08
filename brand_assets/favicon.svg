@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="7" fill="#33271E"/>
+  <!-- sun -->
+  <circle cx="16" cy="14" r="5.4" fill="#C9512B"/>
+  <g stroke="#E2A24A" stroke-width="1.5" stroke-linecap="round">
+    <line x1="16" y1="3.4" x2="16" y2="5.6"/>
+    <line x1="6.7" y1="6.7" x2="8.3" y2="8.3"/>
+    <line x1="25.3" y1="6.7" x2="23.7" y2="8.3"/>
+    <line x1="3.4" y1="14" x2="5.6" y2="14"/>
+    <line x1="28.6" y1="14" x2="26.4" y2="14"/>
+  </g>
+  <!-- waves -->
+  <g fill="none" stroke="#3E8C84" stroke-width="1.7" stroke-linecap="round">
+    <path d="M4 22.5q3 -2.4 6 0t6 0t6 0t6 0"/>
+    <path d="M4 26.6q3 -2.4 6 0t6 0t6 0t6 0" stroke="#2E6F6E"/>
+  </g>
+</svg>

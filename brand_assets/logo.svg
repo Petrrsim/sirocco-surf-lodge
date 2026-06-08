@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" fill="none">
+  <!-- mark -->
+  <g transform="translate(2,6)">
+    <circle cx="26" cy="22" r="9" fill="#C9512B"/>
+    <g stroke="#E2A24A" stroke-width="2.2" stroke-linecap="round">
+      <line x1="26" y1="4" x2="26" y2="8"/>
+      <line x1="11.5" y1="9.5" x2="14.3" y2="12.3"/>
+      <line x1="40.5" y1="9.5" x2="37.7" y2="12.3"/>
+      <line x1="6" y1="22" x2="10" y2="22"/>
+      <line x1="46" y1="22" x2="42" y2="22"/>
+    </g>
+    <g fill="none" stroke-width="2.6" stroke-linecap="round">
+      <path d="M5 38q5.25 -4 10.5 0t10.5 0t10.5 0t10.5 0" stroke="#3E8C84"/>
+      <path d="M5 45q5.25 -4 10.5 0t10.5 0t10.5 0t10.5 0" stroke="#2E6F6E"/>
+    </g>
+  </g>
+  <!-- wordmark -->
+  <text x="64" y="34" font-family="'Fraunces', Georgia, serif" font-weight="600" font-size="27" letter-spacing="0.5" fill="#33271E">Sirocco</text>
+  <text x="65" y="50" font-family="'Outfit', Arial, sans-serif" font-weight="500" font-size="9.5" letter-spacing="4" fill="#8A7A68">SURF LODGE</text>
+</svg>
